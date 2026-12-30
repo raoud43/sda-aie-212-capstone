@@ -23,6 +23,16 @@ Live demo: https://waraqti-jahiza.onrender.com
 
 ![Result page](reports/ui-result.png)
 
+## Screenshots
+
+- Home — upload a handwritten page and see how it was done.
+
+![Nibra home](reports/ui-home.png)
+
+- Result — boxed page, ordered document, summary and chart decision.
+
+![Nibra result](reports/ui-result.png)
+
 ## Dataset
 
 - **Name and source** — GNHK, GoodNotes Handwriting Kollection (Lee, Chung and Lee, ICDAR 2021),
