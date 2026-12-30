@@ -1,0 +1,86 @@
+{
+ "split": "GNHK official test (172 pages, untouched in training)",
+ "map50": 0.7091,
+ "map50_95": 0.3281,
+ "per_class": {
+  "handwritten_line": {
+   "precision": 0.7101,
+   "recall": 0.5972,
+   "ap50": 0.6419
+  },
+  "paragraph": {
+   "precision": 0.6232,
+   "recall": 0.7801,
+   "ap50": 0.7763
+  }
+ },
+ "transcription_before_fix": {
+  "lines": 47,
+  "cer": 0.4927,
+  "wer": 0.6357,
+  "examples": [
+   {
+    "page": "eng_AF_004",
+    "gt": "DFI Rocks",
+    "pred": "df0cc0cccccc9c0ccc0c0f0_1c k o c ker"
+   },
+   {
+    "page": "eng_AF_004",
+    "gt": "what I hope to achieve during this",
+    "pred": "what hopeful achieve"
+   },
+   {
+    "page": "eng_AF_004",
+    "gt": "period of memtorship",
+    "pred": "period"
+   },
+   {
+    "page": "eng_AF_004",
+    "gt": "improve my speaking and writing",
+    "pred": "g improve speaking"
+   },
+   {
+    "page": "eng_AF_004",
+    "gt": "Learn how to run a business",
+    "pred": "5 learn how to win a business"
+   },
+   {
+    "page": "eng_AF_004",
+    "gt": "things i need to do",
+    "pred": "throngs men"
+   },
+   {
+    "page": "eng_AF_007",
+    "gt": "A, B, F, G and H",
+    "pred": "a f or and h"
+   },
+   {
+    "page": "eng_AF_007",
+    "gt": "A",
+    "pred": "p.M.O.Occupation"
+   },
+   {
+    "page": "eng_AF_007",
+    "gt": "Explain the necessity for acquiring good note taking and",
+    "pred": "explain necessity for acquiring good note backing and"
+   },
+   {
+    "page": "eng_AF_007",
+    "gt": "note making techniques",
+    "pred": "note matching techniques"
+   },
+   {
+    "page": "eng_AF_007",
+    "gt": "B",
+    "pred": "iz"
+   },
+   {
+    "page": "eng_AF_007",
+    "gt": "list the methods of note taking & note making",
+    "pred": "lit the methods of note taking # note making"
+   }
+  ],
+  "note": "GT line boxes, TrOCR-small q8 ONNX, word segmentation; wild phone photos",
+  "status": "Measured before the decoder cache fix. Out of date: re-run evaluate_reader.py."
+ }
+}
